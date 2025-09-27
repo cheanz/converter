@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+out/
+~/.birdpix/
+*.png
+*.jpg
+*.jpeg
+*.webp
+runs/
+manifest.db*

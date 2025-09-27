@@ -1,0 +1,10 @@
+typer>=0.12
+pillow>=10.3
+opencv-python-headless>=4.10
+scikit-image>=0.23
+rembg>=2.0
+requests>=2.32
+tqdm>=4.66
+
+[:platform_machine != "aarch64"]
+onnxruntime>=1.17

@@ -1,0 +1,2 @@
+[console_scripts]
+birdpix = birdpix.cli:app

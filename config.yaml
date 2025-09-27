@@ -1,0 +1,12 @@
+sizes: [64, 128]
+palette_colors: 24
+palette_method: auto # libimagequant|fastoctree
+stroke_px: 2
+inner_lines: false # can be toggled via CLI
+crop_padding_pct: 10
+work_grid: 64
+max_workers: 8
+rate_limit_per_host: 4
+retry:
+attempts: 3
+backoff: 0.8
